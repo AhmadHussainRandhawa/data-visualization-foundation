@@ -11,3 +11,5 @@ plt.ylabel("Squares", fontsize=14)
 plt.tick_params(axis='both', labelsize=30)
 
 plt.show()
+
+# Data → Plot instruction → Configure visuals → Render

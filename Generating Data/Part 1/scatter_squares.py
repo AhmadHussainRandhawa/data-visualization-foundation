@@ -1,5 +1,7 @@
 import matplotlib.pyplot as plt
 
+# Data → Plot instruction → Configure visuals → Render
+
 start, end = map(int, input("Enter two numbers separated by space(start and end) to define the range: ").split())
 values = range(start, end + 1)
 power = int(input("Enter the power to which each number should be raised: "))
@@ -14,3 +16,4 @@ plt.ylabel('Squares', fontsize=14)
 plt.tick_params(axis='both', which='major', labelsize=14)
 
 plt.show()
+
